@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rogue-core",
+    "crates/rogue-py",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "ROGUE: Ratio of Global Unshifted Entropy — scRNA-seq cluster purity metric"
+
+[workspace.dependencies]
+numpy = "0.22"
+pyo3 = { version = "0.22", features = ["extension-module"] }

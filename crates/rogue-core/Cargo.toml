@@ -1,0 +1,9 @@
+[package]
+name = "rogue-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core algorithm for ROGUE (Ratio of Global Unshifted Entropy)"
+
+[dependencies]
+rayon = "1.10"

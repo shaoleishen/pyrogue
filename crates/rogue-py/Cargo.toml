@@ -1,0 +1,15 @@
+[package]
+name = "rogue-py"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Python bindings for ROGUE via PyO3"
+
+[lib]
+name = "_rogue"
+crate-type = ["cdylib"]
+
+[dependencies]
+rogue-core = { path = "../rogue-core" }
+pyo3 = { workspace = true }
+numpy = { workspace = true }
